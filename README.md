@@ -71,7 +71,7 @@ I enjoy working with Java, Python, Data Analytics, AI/ML, and enterprise platfor
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Policy Assistant – RAG Based AI Application** | An AI-powered assistant that retrieves relevant information from policy documents and generates context-aware answers using Retrieval-Augmented Generation (RAG). | Python, RAG, OpenAI API, FastAPI |
+| **Policy Assistant – RAG Based AI Application** | An AI-powered assistant that retrieves relevant information from policy documents and generates context-aware answers using Retrieval-Augmented Generation (RAG). | Python, RAG, Gemini, FastAPI |
 | **Deepfake Detection System** | Detects manipulated media using deep learning architectures and image analysis techniques. | Python, CNN, ResNet152, EfficientNetV2, OpenCV |
 | **Leaf Disease Detection** | Classifies plant leaf diseases using deep learning and image processing. | Python, CNN, TensorFlow |
 | **Emotion Detection** | Detects facial emotions using computer vision and facial analysis. | Python, OpenCV, DeepFace |
